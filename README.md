@@ -15,6 +15,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/manjaycoder/leetcode-solution/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/manjaycoder/leetcode-solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manjaycoder/leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/manjaycoder/leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/manjaycoder/leetcode-solution/tree/master/0041-first-missing-positive) |
@@ -49,6 +50,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/manjaycoder/leetcode-solution/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/manjaycoder/leetcode-solution/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/manjaycoder/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/manjaycoder/leetcode-solution/tree/master/0179-largest-number) |
@@ -115,6 +117,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/manjaycoder/leetcode-solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manjaycoder/leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/manjaycoder/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0165-compare-version-numbers](https://github.com/manjaycoder/leetcode-solution/tree/master/0165-compare-version-numbers) |
